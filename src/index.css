@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+
+  --color-primary: #3b82f6;
+  --color-text-main: #1e293b;
+  --color-text-muted: #64748b;
+  --color-text-table: #334155;
+  --color-bg-start: #e0eafc;
+  --color-bg-end: #cfdef3;
+  --color-input-bg: #f1f5f9;
+  --color-input-border: #e2e8f0;
+  --color-btn-outline: #cbd5e1;
+  --color-card-bg: rgba(255, 255, 255, 0.7);
+  --color-card-bg-solid: rgba(255, 255, 255, 0.8);
+  --color-card-border: rgba(255, 255, 255, 0.3);
+  --color-card-border-strong: rgba(255, 255, 255, 0.4);
+}
+
+body {
+  background: linear-gradient(135deg, var(--color-bg-start) 0%, var(--color-bg-end) 100%);
+  background-attachment: fixed;
+  color: var(--color-text-main);
+  min-height: 100vh;
+}
+
+/* Base utilities based on Design HTML */
+.glass-card {
+  background: var(--color-card-bg);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid var(--color-card-border);
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+  border-radius: 16px;
+}
+
+.dashboard-card {
+  background: var(--color-card-bg-solid);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--color-card-border-strong);
+  border-radius: 16px;
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: #fff;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: transform 0.1s;
+}
+.btn-primary:hover {
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background: #fff;
+  border: 1px solid var(--color-btn-outline);
+  color: var(--color-text-muted);
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+.btn-outline:hover {
+  background: #f8fafc;
+  color: var(--color-text-main);
+}
+
+.stat-label {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.stat-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-text-main);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-btn-outline);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-muted);
+}
